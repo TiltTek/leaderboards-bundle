@@ -1,8 +1,22 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `tilttek/leaderboards-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.3-alpha - 2026-12-01
+
+### Changed
+
+- The development requirements accept `phil/privacy-bundle` 0.4, the minor version of its main branch and no earlier
+  one, so that the package installs on its own beside that bundle.
+
+### Security
+
+- Requires `tilttek/leaderboards` 0.2.2-alpha, whose `Chance::roll()` seeds the dice of a team under a key HKDF derives
+  from the secret, no longer under the secret itself; earlier versions are no longer accepted.
 
 ## 0.1.2-alpha - 2026-11-25
 

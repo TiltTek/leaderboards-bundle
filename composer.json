@@ -28,12 +28,12 @@
         "psr/event-dispatcher": "^1.0",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
-        "tilttek/leaderboards": "^0.2@dev"
+        "tilttek/leaderboards": "^0.2.2@dev"
     },
     "require-dev": {
         "doctrine/doctrine-bundle": "^3.4",
         "doctrine/orm": "^3.8",
-        "phil/privacy-bundle": "^0.3@dev",
+        "phil/privacy-bundle": "^0.4@dev",
         "phil/ux-kit": ">=0.5.0-alpha <1.0",
         "phpunit/phpunit": "^13.4",
         "symfony/cache": "^8.2",
