@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=6c4ea23367bdf895d29518aa2ee986764c7f91362027126346cbc9c0cd071702 -->
+<!-- phil-dev source-sha256=de8c31c086170efbb4ad590b4aabc52c350bc591e1876c8b57d2cc61750f89af -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,18 +7,40 @@ Tous les changements notables de `tilttek/leaderboards-bundle` sont consignés d
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.5-alpha - 2026-12-11
 
-La prochaine version est la 0.1.4-alpha.
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/ux-twig-component`), pour son durcissement des requêtes auxquelles les composants
+  répondent ; les versions antérieures ne sont plus acceptées.
+
+### Ajouté
+
+- `doc/scheduling.md` dit que deux exécutions au même moment annoncent chaque instantané et chaque règlement une seule
+  fois, l'insertion qui aboutit décidant quelle exécution distribue les événements ; un test lance `TakeDueHandler` sur
+  ce qu'une autre exécution a pris entre-temps.
+
+### Modifié
+
+- `LeaderboardsExtension` sans horloge date l'écran de ligue et la célébration par l'horloge globale de Symfony,
+  `Clock::get()`, et non plus par celle du système. `symfony/clock` passe des dépendances de développement aux
+  dépendances.
+
+### Corrigé
+
+- La commande qui lance la suite d'intégration, dans `doc/testing.md`, nomme `packages/leaderboards-bundle`, le chemin
+  du paquet dans le monodépôt, et non plus `packages/tilttek-leaderboards-bundle`.
+
+## 0.1.4-alpha - 2026-12-02
 
 ### Modifié
 
 - La planification `tilttek_leaderboards` a un état par défaut : le bundle ajoute en tête `stateful: true` et
-  `process_only_last_missed_run: true` à `scheduler.schedules.tilttek_leaderboards` de Symfony 8.2, pour qu'un *worker* qui
-  redémarre reprenne où le précédent s'est arrêté, envoie en une seule les exécutions manquées entre-temps et tourne
+  `process_only_last_missed_run: true` à `scheduler.schedules.tilttek_leaderboards` de Symfony 8.2, pour qu'un *worker*
+  qui redémarre reprenne où le précédent s'est arrêté, envoie en une seule les exécutions manquées entre-temps et tourne
   sous le verrou `scheduler_tilttek_leaderboards` de `lock.factory` quand ce service existe. La configuration
-  `scheduler.schedules.tilttek_leaderboards` de l'application passe par-dessus ces options ; la doc dit comment partager le bassin et
-  le verrou entre des hôtes.
+  `scheduler.schedules.tilttek_leaderboards` de l'application passe par-dessus ces options ; la doc dit comment partager
+  le bassin et le verrou entre des hôtes.
 
 ## 0.1.3-alpha - 2026-12-01
 
