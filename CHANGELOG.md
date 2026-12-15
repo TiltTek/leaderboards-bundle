@@ -6,6 +6,19 @@ All notable changes to `tilttek/leaderboards-bundle` will be documented in this 
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.0-alpha - 2026-12-15
+
+### Added
+
+- `DbalExclusionStore` and the table `tilttek_leaderboards_exclusion`, keyed on member, board — `*` for every board —
+  and start, given to `Leaderboards` in memory and in DBAL alike; the exclusions are exported and erased with the
+  member through `phil/privacy-bundle`.
+
+### Changed
+
+- Requires `tilttek/leaderboards` 0.3.0-alpha, released beside this version, for the exclusions; earlier versions are no
+  longer accepted.
+
 ## 0.1.5-alpha - 2026-12-11
 
 ### Security
