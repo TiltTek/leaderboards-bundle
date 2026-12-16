@@ -29,7 +29,7 @@
         "symfony/clock": "^8.2",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
-        "tilttek/leaderboards": "^0.3@dev"
+        "tilttek/leaderboards": "^0.3@dev || ^0.4@dev"
     },
     "require-dev": {
         "doctrine/doctrine-bundle": "^3.4",
@@ -37,11 +37,11 @@
         "phil/privacy-bundle": "^0.6@dev",
         "phil/ux-kit": ">=0.5.0-alpha <1.0",
         "phpunit/phpunit": "^13.4",
-        "symfony/cache": "^8.2",
+        "symfony/cache": "^8.2.2",
         "symfony/console": "^8.2",
         "symfony/event-dispatcher": "^8.2",
         "symfony/framework-bundle": "^8.2",
-        "symfony/http-kernel": "^8.2",
+        "symfony/http-kernel": "^8.2.2",
         "symfony/messenger": "^8.2",
         "symfony/scheduler": "^8.2",
         "symfony/translation": "^8.2",
@@ -81,7 +81,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }

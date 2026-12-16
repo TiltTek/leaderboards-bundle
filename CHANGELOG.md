@@ -6,6 +6,18 @@ All notable changes to `tilttek/leaderboards-bundle` will be documented in this 
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.0-alpha - 2026-12-16
+
+### Added
+
+- `league_exclusions`, false by default: true gives the `ExclusionStore` to `Leagues`, whose leagues then honour the
+  exclusions.
+
+### Changed
+
+- Requires the version of `tilttek/leaderboards` released beside this one, for the exclusions in the leagues.
+- Accepts `tilttek/leaderboards` 0.4, the minor version published on 2026-12-16, as well as 0.3.
+
 ## 0.2.0-alpha - 2026-12-15
 
 ### Added
