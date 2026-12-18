@@ -1,9 +1,9 @@
-<!-- phil-dev source-sha256=c11a6b0deba6e2c379f4636803c63371b55901f878768b93a14e2918762ba669 -->
+<!-- phil-dev source-sha256=acea289987b9435dbc2df8af5b490408ffab94977fd63dd203cbf04ad557191b -->
 # Installation
 
 ## Prérequis
 
-- PHP 8.5 ou plus récent, Symfony 8.2, Doctrine DBAL 4.6 et `doctrine/doctrine-bundle`.
+- PHP 8.5 ou plus récent, Symfony 8.2.2, Doctrine DBAL 4.6 et `doctrine/doctrine-bundle`.
 - `tilttek/activity-bundle`, pour garder le journal d'activité que lit la projection.
 - Facultatifs : `doctrine/orm` (les tables dans le schéma généré), `symfony/console` (les commandes),
   `symfony/twig-bundle` et `symfony/translation` (les gabarits), `symfony/ux-twig-component` et les recettes `Card`,
@@ -36,5 +36,5 @@ calendrier, ou exécutez `tilttek:leaderboards:snapshot`, `tilttek:leaderboards:
 Pour l'écran de ligue, installez les recettes du kit ([Gabarits](templates.md#the-recipes-of-the-kit)) :
 
 ```sh
-bin/console ux:install card badge empty --kit=github.com/parler-haut-interagir-librement/ux-kit
+bin/console ux:install card badge empty --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```

@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- PHP 8.5 or later, Symfony 8.2, Doctrine DBAL 4.6 and `doctrine/doctrine-bundle`.
+- PHP 8.5 or later, Symfony 8.2.2, Doctrine DBAL 4.6 and `doctrine/doctrine-bundle`.
 - `tilttek/activity-bundle`, to keep the journal of activity the projection reads.
 - Optional: `doctrine/orm` (the tables in the generated schema), `symfony/console` (the commands), `symfony/twig-bundle`
   and `symfony/translation` (the templates), `symfony/ux-twig-component` and the recipes `Card`, `Badge` and `Empty` of
@@ -33,5 +33,5 @@ slide the windows ([Scheduling](scheduling.md)).
 For the league screen, install the recipes of the kit ([Templates](templates.md#the-recipes-of-the-kit)):
 
 ```sh
-bin/console ux:install card badge empty --kit=github.com/parler-haut-interagir-librement/ux-kit
+bin/console ux:install card badge empty --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
