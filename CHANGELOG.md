@@ -6,6 +6,21 @@ All notable changes to `tilttek/leaderboards-bundle` will be documented in this 
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.3.2-alpha - 2026-12-22
+
+### Changed
+
+- The templates page names only the PHIL UX kit, the one whose recipes the package is built of: the Shadcn kit
+  is no longer said to render them alike.
+- A standing has a budget of queries in the tests: eight, whatever the number of members ranked. The development
+  requirements take `phil/dev-tools` 0.9, which counts them.
+
+### Security
+
+- Refuses `twig/twig` before 3.32.1 when installed: the security release of Twig of 2026-12-21 fixes the advisories on
+  the earlier versions, which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`,
+  `CVE-2026-156285` and `CVE-2026-156286`.
+
 ## 0.3.1-alpha - 2026-12-18
 
 ### Changed

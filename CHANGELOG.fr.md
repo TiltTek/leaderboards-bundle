@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=0fd8f4e83d3c02268f5e811bb0b00218229e0f694918aa1797ff167bb4932a9f -->
+<!-- phil-dev source-sha256=0cb46a31767be7db854398199e2994ec4a6b9ad33e0a6941b84caadaf6ef0946 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `tilttek/leaderboards-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.2-alpha - 2026-12-22
+
+### Modifié
+
+- La page des gabarits ne nomme plus que le kit PHIL UX, celui dont les recettes construisent le paquet : le kit
+  Shadcn n'est plus présenté comme en produisant le même rendu.
+- Un classement a un budget de requêtes dans les tests : huit, quel que soit le nombre de membres classés. Les
+  exigences de développement prennent `phil/dev-tools` 0.9, qui les compte.
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.3.1-alpha - 2026-12-18
 
