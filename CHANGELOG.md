@@ -6,6 +6,32 @@ All notable changes to `tilttek/leaderboards-bundle` will be documented in this 
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.4.0-alpha - 2026-12-29
+
+**When upgrading**: on MySQL and MariaDB, run the migration that the next `doctrine:migrations:diff` writes, which
+brings the identifiers and the codes to `utf8mb4_bin` and keeps every row. It stops if a table holds two identifiers
+that differ by final spaces only. See [Upgrading from 0.3](doc/database.md#upgrading-from-03). On PostgreSQL, there is
+nothing to run.
+
+### Changed
+
+- The development requirements accept `phil/privacy-bundle` 0.7, the minor version its main branch opens, as well as
+  0.6.
+
+### Security
+
+- Refuses `tilttek/activity-bundle` before 0.3.0-alpha when it is installed, where MySQL and MariaDB took two members
+  whose identifiers differ by case or accents for one; earlier versions are no longer accepted.
+- On MySQL and MariaDB, the scores, the exclusions and the choice to appear by name or pseudonym of `ann` are no longer
+  read, replaced, exported or erased as those of `Ann` or `ánn`: the tables took the default collation of the server,
+  which ignores case and accents. `LeaderboardsTables::configure()` takes the platform of the connection, which the
+  schema listener gives.
+- On MySQL and MariaDB, the scores, exclusions, leagues, leads and appearances of `ann` are no longer read, counted,
+  exported or erased as those of a member whose identifier differs by final spaces only, which these databases ignore:
+  the lengths are compared too. A row whose key is already the other's is refused with `IdentifierTaken`, and theirs
+  stays as it is. A projection logs this as an error, skips the score or the place in the league and goes on for the
+  others; correct one of the two identifiers, then rebuild it. Any other error still stops it.
+
 ## 0.3.2-alpha - 2026-12-22
 
 ### Changed

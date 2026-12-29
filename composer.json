@@ -26,6 +26,7 @@
         "phil/resource": "^0.1@dev",
         "psr/clock": "^1.0",
         "psr/event-dispatcher": "^1.0",
+        "psr/log": "^3.0",
         "symfony/clock": "^8.2",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
@@ -35,7 +36,7 @@
         "doctrine/doctrine-bundle": "^3.4",
         "doctrine/orm": "^3.8",
         "phil/dev-tools": "^0.9@alpha",
-        "phil/privacy-bundle": "^0.6@dev",
+        "phil/privacy-bundle": "^0.6@dev || ^0.7@dev",
         "phil/ux-kit-bundle": ">=0.5.0-alpha <1.0",
         "phpunit/phpunit": "^13.4",
         "symfony/cache": "^8.2.2",
@@ -50,11 +51,12 @@
         "symfony/ux-twig-component": "^3.9.1",
         "symfony/yaml": "^8.2",
         "tilttek/activity": "^0.1@dev",
-        "tilttek/activity-bundle": "^0.2@dev",
+        "tilttek/activity-bundle": "^0.3@dev",
         "twig/twig": "^3.32.1"
     },
     "conflict": {
         "symfony/cache": "<8.2.2",
+        "tilttek/activity-bundle": "<0.3",
         "twig/twig": "<3.32.1"
     },
     "suggest": {
@@ -83,7 +85,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.3.x-dev"
+            "dev-main": "0.4.x-dev"
         }
     }
 }
