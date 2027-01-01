@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=acea289987b9435dbc2df8af5b490408ffab94977fd63dd203cbf04ad557191b -->
+<!-- phil-dev source-sha256=cff335663d9839ab1198123212d182a65ecbee47d5f04e48548e8705bd19446e -->
 # Installation
 
 ## Prérequis
@@ -36,5 +36,9 @@ calendrier, ou exécutez `tilttek:leaderboards:snapshot`, `tilttek:leaderboards:
 Pour l'écran de ligue, installez les recettes du kit ([Gabarits](templates.md#the-recipes-of-the-kit)) :
 
 ```sh
-bin/console ux:install card badge empty --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+composer require symfony/http-client
+composer require --dev symfony/ux-toolkit
+for recipe in card badge empty; do
+    php bin/console ux:install $recipe --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+done
 ```

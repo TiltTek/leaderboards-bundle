@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3d2360f7bfd91393eee1ac74ea20ae96433f966d8dd7dcc6637a24f1c89c1464 -->
+<!-- phil-dev source-sha256=22254f99fcdb2e3773d66ed2a6e6105f34a19a8f27b666e407db84f36f68a47b -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,23 @@
 Tous les changements notables de `tilttek/leaderboards-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.1-alpha - 2027-01-01
+
+### Sécurité
+
+- Refuse `tilttek/activity-bundle` avant la 0.3.1-alpha quand il est installé, dont l'export d'un membre pouvait perdre
+  ses dernières entrées ; les versions antérieures ne sont plus acceptées.
+
+### Modifié
+
+- Les dépendances de développement acceptent `tilttek/activity` 0.2, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.1.
+
+### Corrigé
+
+- La documentation installe les recettes du kit une à la fois, et dit que `symfony/http-client` est nécessaire : sa
+  commande en nommait plusieurs, ce que `ux:install` refuse.
 
 ## 0.4.0-alpha - 2026-12-29
 
